@@ -5,6 +5,8 @@ import { PhoneFrame } from '@/components/PhoneFrame'
 import { ProjectTitle } from '@/components/ProjectTitle'
 import { ProjectLink } from '@/components/ProjectLink'
 import { SparkleIcon } from '@/components/SparkleIcon'
+import parafia from '@/images/parafia-studzionka.png'
+import parafiaLogo from '@/images/parafia-logo.png'
 import arex from '@/images/arex.png'
 import arexLogo from '@/images/arex-logo.png'
 import cameraCapture from '@/images/camera-capture.jpg'
@@ -25,6 +27,61 @@ import rokitaLogo from '@/images/rokita-logo.png'
 export default function Page() {
   return (
     <Layout>
+      <Article id="parafia-studzionka" date="2026-11-22" type="www">
+        <CoverImage
+          image={parafia}
+          alt="Strona internetowa Parafii Wniebowzięcia NMP w Studzionce"
+        />
+
+        <ProjectTitle
+          logo={parafiaLogo}
+          href="https://www.parafiastudzionka.pl"
+          tagline={
+            <>Nowa strona parafii z&nbsp;ogłoszeniami i&nbsp;intencjami</>
+          }
+        >
+          <a href="#parafia-studzionka">Parafia w&nbsp;Studzionce</a>
+        </ProjectTitle>
+
+        <Badges>
+          <Badge tech="rails" />
+          <Badge tech="tailwind" />
+        </Badges>
+
+        <p>
+          Strona internetowa Parafii Wniebowzięcia Najświętszej Maryi Panny
+          w&nbsp;Studzionce, która zastąpiła starą stronę parafii. Parafianie
+          znajdą na niej ogłoszenia, zwiastuny, porządek mszy z&nbsp;intencjami
+          na najbliższy tydzień i&nbsp;galerie zdjęć, a&nbsp;parafia sama dodaje
+          treści przez prosty panel administracyjny.
+        </p>
+
+        <h3>
+          <SparkleIcon /> Jakie problemy rozwiązuje?
+        </h3>
+
+        <ul>
+          <li>
+            Msze święte na najbliższe 7&nbsp;dni od razu na stronie głównej,
+            z&nbsp;intencjami na każdy dzień
+          </li>
+          <li>
+            Intencje odczytywane automatycznie ze zwiastuna w&nbsp;PDF - parafia
+            tylko je sprawdza i&nbsp;zatwierdza
+          </li>
+          <li>
+            Powiadomienia e-mail o&nbsp;nowych ogłoszeniach i&nbsp;zwiastunach
+            dla zapisanych parafian
+          </li>
+          <li>
+            Galerie zdjęć z&nbsp;wydarzeń i&nbsp;archiwum zwiastunów
+            przeniesione ze starej strony
+          </li>
+        </ul>
+
+        <ProjectLink href="/projekty/parafia-studzionka" />
+      </Article>
+
       <Article id="arex" date="2026-10-21" type="www">
         <CoverImage
           image={arex}
