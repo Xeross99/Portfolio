@@ -70,12 +70,12 @@ export default function Page() {
             tylko je sprawdza i&nbsp;zatwierdza
           </li>
           <li>
-            Powiadomienia e-mail o&nbsp;nowych ogłoszeniach i&nbsp;zwiastunach
-            dla zapisanych parafian
+            Powiadomienia e-mail o&nbsp;nowych ogłoszeniach, zwiastunach
+            i&nbsp;galeriach dla zapisanych parafian
           </li>
           <li>
-            Galerie zdjęć z&nbsp;wydarzeń i&nbsp;archiwum zwiastunów
-            przeniesione ze starej strony
+            Galerie zdjęć z&nbsp;wydarzeń i&nbsp;zwiastuny w&nbsp;PDF
+            z&nbsp;archiwum przeniesionym ze starej strony
           </li>
         </ul>
 

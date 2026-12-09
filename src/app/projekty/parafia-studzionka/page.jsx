@@ -72,8 +72,8 @@ export default function Page() {
         </li>
         <li>Galerie zdjęć z&nbsp;wydarzeń, powiększane jednym kliknięciem</li>
         <li>
-          Powiadomienia e-mail o&nbsp;nowych ogłoszeniach i&nbsp;zwiastunach dla
-          parafian, którzy się zapiszą
+          Powiadomienia e-mail o&nbsp;nowych ogłoszeniach, zwiastunach
+          i&nbsp;galeriach dla parafian, którzy się zapiszą
         </li>
         <li>
           Informacje o&nbsp;parafii: historia, relikwie, ministranci, szafarze,
@@ -106,7 +106,7 @@ export default function Page() {
         <li>
           PhotoSwipe - powiększanie zdjęć w&nbsp;galeriach i&nbsp;ogłoszeniach
         </li>
-        <li>Wdrożenie przez Kamal na własny serwer, za Cloudflare</li>
+        <li>Wdrożenie przez Kamal na wynajęty serwer, za Cloudflare</li>
       </ul>
 
       <h3>
@@ -114,14 +114,14 @@ export default function Page() {
       </h3>
 
       <p>
-        Najwięcej pracy wymagały intencje mszalne. Parafia co tydzień
-        przygotowuje zwiastun w&nbsp;Wordzie i&nbsp;publikuje go jako PDF, więc
-        zamiast wpisywać intencje drugi raz na stronę, strona sama odczytuje je
-        z&nbsp;tabeli w&nbsp;zwiastunie. Żeby odczyt był pewny, sprawdziłem go
-        na całym archiwum zwiastunów i&nbsp;poprawiałem kolejne nietypowe
-        przypadki - obrócone strony, tabele obok siebie czy pasterkę
-        o&nbsp;północy. Odczytane intencje trafiają do panelu jako szkice
-        i&nbsp;pojawiają się na stronie dopiero po zatwierdzeniu.
+        Najwięcej pracy wymagały intencje mszalne. Parafia przygotowuje zwiastun
+        w&nbsp;Wordzie i&nbsp;publikuje go jako PDF, więc zamiast wpisywać
+        intencje drugi raz na stronę, strona sama odczytuje je z&nbsp;tabeli
+        w&nbsp;zwiastunie. Żeby odczyt był pewny, sprawdziłem go na całym
+        archiwum zwiastunów i&nbsp;poprawiałem kolejne nietypowe przypadki -
+        obrócone strony, tabele obok siebie czy pasterkę o&nbsp;północy.
+        Odczytane intencje trafiają do panelu jako szkice i&nbsp;pojawiają się
+        na stronie dopiero po zatwierdzeniu.
       </p>
 
       <p>
