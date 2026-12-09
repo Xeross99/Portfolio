@@ -1,4 +1,6 @@
 import { SparkleIcon } from '@/components/SparkleIcon'
+import { PencilIcon } from '@/components/PencilIcon'
+import { StackIcon } from '@/components/StackIcon'
 import { ProjectLayout } from '@/components/ProjectLayout'
 import { Badge, Badges } from '@/components/Badge'
 import { ProjectTitle } from '@/components/ProjectTitle'
@@ -96,7 +98,7 @@ export default function Page() {
       </ul>
 
       <h3>
-        <SparkleIcon /> Technologie
+        <StackIcon /> Technologie
       </h3>
 
       <ul>
@@ -119,7 +121,7 @@ export default function Page() {
       </ul>
 
       <h3>
-        <SparkleIcon /> Jak wyglądała praca nad projektem?
+        <PencilIcon /> Jak wyglądała praca nad projektem?
       </h3>
 
       <p>

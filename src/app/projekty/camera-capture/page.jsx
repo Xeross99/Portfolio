@@ -1,6 +1,9 @@
 import Image from 'next/image'
 import { PhotoGallery, Zoomable } from '@/components/PhotoGallery'
 import { SparkleIcon } from '@/components/SparkleIcon'
+import { WindowIcon } from '@/components/WindowIcon'
+import { PencilIcon } from '@/components/PencilIcon'
+import { StackIcon } from '@/components/StackIcon'
 import { ProjectLayout } from '@/components/ProjectLayout'
 import { Badge, Badges } from '@/components/Badge'
 import { CoverImage } from '@/components/Article'
@@ -134,7 +137,7 @@ export default function Page() {
       </ul>
 
       <h3>
-        <SparkleIcon /> Jak wygląda aplikacja?
+        <WindowIcon /> Jak wygląda aplikacja?
       </h3>
 
       <p>
@@ -207,7 +210,7 @@ export default function Page() {
       </PhotoGallery>
 
       <h3>
-        <SparkleIcon /> Technologie
+        <StackIcon /> Technologie
       </h3>
 
       <ul>
@@ -237,7 +240,7 @@ export default function Page() {
       </ul>
 
       <h3>
-        <SparkleIcon /> Jak wyglądała praca nad projektem?
+        <PencilIcon /> Jak wyglądała praca nad projektem?
       </h3>
 
       <p>
