@@ -63,6 +63,11 @@ export default function Page() {
           tylko je sprawdza i&nbsp;zatwierdza, zamiast przepisywać ręcznie
         </li>
         <li>
+          Przy każdej intencji przycisk „Dodaj do kalendarza” - plik kalendarza
+          na iPhonie i&nbsp;Macu, Kalendarz Google na Androidzie,
+          z&nbsp;przypomnieniem dzień i&nbsp;godzinę przed mszą
+        </li>
+        <li>
           Ogłoszenia ze zdjęciami, np. plan kolędy z&nbsp;terminami
           i&nbsp;ulicami
         </li>
@@ -79,6 +84,10 @@ export default function Page() {
           Informacje o&nbsp;parafii: historia, relikwie, ministranci, szafarze,
           diakonia i&nbsp;organiści, przygotowanie do małżeństwa, ochrona dzieci
           i&nbsp;młodzieży, kontakt z&nbsp;mapą
+        </li>
+        <li>
+          Lista zmarłych parafian z&nbsp;wyszukiwarką po imieniu, nazwisku,
+          ulicy albo wieku - działa także bez polskich znaków
         </li>
         <li>
           Stare linki do strony parafii dalej działają i&nbsp;prowadzą
